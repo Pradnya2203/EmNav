@@ -6,6 +6,7 @@ EmNav is an AI agent that conducts debt counselling conversations by detecting a
 ---
 
 ## Screenshots
+<img width="1461" height="829" alt="Screenshot 2026-04-04 at 7 56 46 PM" src="https://github.com/user-attachments/assets/7aeea0a1-d6bd-41c0-9edf-2cbe9714f528" />
 
 ---
 
