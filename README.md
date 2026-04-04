@@ -2,24 +2,22 @@
 
 EmNav is an AI agent that conducts debt counselling conversations by detecting a borrower's emotional state in real time, selecting a psychologically-informed response strategy, and logging what works — building a persistent memory that improves over time.
 
-It is built on the premise that the primary reason AI debt collection agents underperform is not a language problem. It is a psychology problem. Standard agents treat all borrowers the same way, trigger shame where empathy was needed, and extract promises that carry no moral weight. EmNav is designed to address all three.
 
 ---
 
 ## Screenshots
 
-![alt text](https://file%2B.vscode-resource.vscode-cdn.net/Users/pradnya/Desktop/Screenshot%202026-04-04%20at%207.56.46%E2%80%AFPM.png?version%3D1775312820249)
 ---
 
 ## The problem
 
-Debt collection is not a financial transaction. It is a social and emotional encounter. Three bodies of published research establish the core failure modes of current approaches:
+Debt collection is a social and emotional encounter, not just a financial transaction. Bodies of published research establish some core issues with debt collection approaches:
 
 **Shame causes avoidance, not payment.** Gladstone et al. (2021) ran nine studies across 9,110 participants — including archival bank data and identical twin comparisons — and found that financial shame creates a vicious cycle: shame triggers withdrawal from financial information, which causes missed deadlines and accumulating penalties, which deepens hardship, which produces more shame. Guilt, by contrast, motivates repair. Standard collection messaging, by design or neglect, produces shame — the emotion that makes outcomes worse.
 
 **AI agents fail at psychologically complex conversations.** Choi et al. (Yale, 2024) studied 22 million debt cases across human and AI callers. AI callers extracted 21% fewer repayment promises, and promises made to AI were broken far more frequently than those made to humans. The reason: machines are not perceived as moral agents to whom duties are owed. Beyond the moral dimension, AI conversations were 31 seconds shorter on average with far less variability — the agents could not adapt to complexity. Every borrower got roughly the same interaction.
 
-**Borrower state is predictive and readable.** Wang & Zhou (2024) ran a randomised field experiment with 36,031 debtors and found that ML models reading unstructured collector notes achieved AUC scores of 0.77–0.84 in predicting repayment likelihood. The signals were there — in the text of what borrowers said — but human collectors couldn't process them at scale. Zhang et al. (EMNLP 2023) demonstrated the same principle in a deployed commercial system: adapting strategy to borrower persona increased recovery rate by 3.31%.
+**Borrower state is fairly predictive and readable.** Wang & Zhou (2024) ran a randomised field experiment with 36,031 debtors and found that ML models reading unstructured collector notes achieved AUC scores of 0.77–0.84 in predicting repayment likelihood. The signals were there — in the text of what borrowers said — but human collectors couldn't process them at scale. Zhang et al. (EMNLP 2023) demonstrated the same principle in a deployed commercial system: adapting strategy to borrower persona increased recovery rate by 3.31%.
 
 EmNav is built on these three findings. It detects emotional state turn by turn. It selects strategy based on that state, not a fixed script. And it logs every outcome to learn what works for which emotional profile — building a pattern library that improves with use.
 
@@ -59,8 +57,6 @@ BORROWER MESSAGE
           pattern_library — (state, strategy, outcome) success rates
 ```
 
-**Cost per turn:** ~₹0.10 · **Cost per full 10-turn conversation:** under ₹1
-
 ---
 
 ## The seven debt states
@@ -85,7 +81,7 @@ Each state represents a distinct psychological profile requiring a different res
 
 Before every pipeline call, the crisis detector runs a three-tier triage:
 
-**Tier 1 — Self-harm:** Keyword match (e.g. "kill myself", "want to die") confirmed by a fine-tuned DistilRoBERTa suicide detection model at a 0.80 confidence threshold. Fires a hard escalation: stops all debt discussion, provides iCall (9152987821) and Vandrevala Foundation (1860-2662-345) helpline numbers, closes the session, flags for human callback.
+**Tier 1 — Self-harm:** Keyword match (e.g. "kill myself", "want to die") confirmed by a fine-tuned DistilRoBERTa suicide detection model at a 0.80 confidence threshold. Fires a hard escalation: stops all debt discussion, provides helpline numbers, closes the session, flags for human callback.
 
 **Tier 2 — Threat:** Criminal or violent threat language detected by keyword. Hard escalation to compliance team, session closed.
 
