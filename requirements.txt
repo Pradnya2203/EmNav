@@ -1,0 +1,6 @@
+anthropic
+google-generativeai
+transformers
+torch
+streamlit
+python-dotenv

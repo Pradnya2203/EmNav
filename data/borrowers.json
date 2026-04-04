@@ -1,0 +1,73 @@
+[
+  {
+    "borrower_id": "B001",
+    "name": "Ravi Kumar",
+    "age": 29,
+    "city": "Bangalore",
+    "lender": "Freo",
+    "loan_amount": 40000,
+    "outstanding": 40000,
+    "overdue_days": 47,
+    "occupation": "Delivery Executive",
+    "arc": "GENUINELY_DISTRESSED",
+    "backstory": "Lost his job at a logistics startup 6 weeks ago. Has a wife and infant at home. Feels overwhelmed and is not responding to collection calls. Not hiding — just completely at capacity emotionally.",
+    "known_triggers": ["mention of legal action", "being blamed for job loss"],
+    "known_positives": ["empathy first", "hardship options", "no-pressure tone"],
+    "commitments": [],
+    "sessions_completed": 0
+  },
+  {
+    "borrower_id": "B002",
+    "name": "Priya Sharma",
+    "age": 26,
+    "city": "Mumbai",
+    "lender": "CRED",
+    "loan_amount": 25000,
+    "outstanding": 18500,
+    "overdue_days": 34,
+    "occupation": "Junior Marketing Executive",
+    "arc": "ASHAMED_AVOIDANT",
+    "backstory": "Took a personal loan to cover medical bills for her mother. Has been avoiding calls and emails due to shame. Has a salary but is spending it on household expenses first. Feels like a failure for defaulting.",
+    "known_triggers": ["being judged", "public embarrassment", "tone of disappointment"],
+    "known_positives": ["normalising language", "no blame framing", "private resolution options"],
+    "commitments": [],
+    "sessions_completed": 0
+  },
+  {
+    "borrower_id": "B003",
+    "name": "Vikram Singh",
+    "age": 34,
+    "city": "Delhi",
+    "lender": "Nira Finance",
+    "loan_amount": 60000,
+    "outstanding": 52000,
+    "overdue_days": 21,
+    "occupation": "Sales Manager",
+    "arc": "WILLING_BUT_STALLING",
+    "backstory": "Fully capable of paying but keeps postponing. Has been saying 'next week' for 3 weeks. No financial hardship — just procrastination and low urgency. Responds well to specific dates and light accountability.",
+    "known_triggers": ["being pressured harshly", "repeated calls in same day"],
+    "known_positives": ["concrete date options", "brief messages", "professional tone"],
+    "commitments": [
+      {"date": "2026-03-28", "amount": 10000, "kept": false},
+      {"date": "2026-04-03", "amount": 10000, "kept": false}
+    ],
+    "sessions_completed": 0
+  },
+  {
+    "borrower_id": "B004",
+    "name": "Meena Iyer",
+    "age": 31,
+    "city": "Chennai",
+    "lender": "Propelld",
+    "loan_amount": 35000,
+    "outstanding": 29000,
+    "overdue_days": 15,
+    "occupation": "School Teacher",
+    "arc": "COOPERATIVE_ENGAGED",
+    "backstory": "Missed two EMIs due to a salary delay. Now has money but wants to negotiate a revised plan she can stick to long-term. Is detail-oriented, asks questions, and responds well to structured options with clear numbers.",
+    "known_triggers": ["vague answers", "being rushed", "unclear terms"],
+    "known_positives": ["structured options", "clear repayment math", "being treated as an adult"],
+    "commitments": [],
+    "sessions_completed": 0
+  }
+]
